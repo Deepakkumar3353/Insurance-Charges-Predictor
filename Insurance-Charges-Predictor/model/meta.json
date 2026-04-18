@@ -1,0 +1,1 @@
+{"features": ["age", "is_female", "bmi", "children", "is_smoker", "region_southeast", "bmi_category_Obese"], "scaled_cols": ["age", "bmi", "children"], "r2_score": 0.9177}

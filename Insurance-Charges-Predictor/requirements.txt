@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+scikit-learn
+numpy
+pandas
+joblib
+streamlit
+requests
